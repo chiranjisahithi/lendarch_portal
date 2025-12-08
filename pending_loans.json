@@ -1,0 +1,88 @@
+[
+  {
+    "id": "LA-2024-000001",
+    "timestamp": "2025-12-07T01:02:16.592951",
+    "applicant": {
+      "name": "John Smith",
+      "email": "john@example.com",
+      "phone": "+1-555-123-4567",
+      "credit_score": 750
+    },
+    "loan": {
+      "type": "Personal Loan",
+      "amount": 50000,
+      "term_months": 60,
+      "interest_rate": 8.5,
+      "monthly_payment": 990.11
+    },
+    "financial": {
+      "annual_income": 120000,
+      "debt_to_income": 0.25,
+      "employment_status": "Employed",
+      "employment_years": 5,
+      "bank_balance": 25000
+    },
+    "verification": {
+      "id_verified": true,
+      "income_verified": true,
+      "bank_statements": true,
+      "tax_returns": true,
+      "employment_letter": false
+    },
+    "risk": {
+      "default_risk": "LOW",
+      "fraud_score": 0.2,
+      "recommendation": "APPROVE"
+    },
+    "callback_url": "http://localhost:5050/api/test",
+    "status": "pending",
+    "approved_by": null,
+    "decision_time": null,
+    "decision": null,
+    "conditions": [],
+    "notes": null
+  },
+  {
+    "id": "LA-2024-000001",
+    "timestamp": "2025-12-07T01:02:52.227371",
+    "applicant": {
+      "name": "John Smith",
+      "email": "john@example.com",
+      "phone": "+1-555-123-4567",
+      "credit_score": 750
+    },
+    "loan": {
+      "type": "Personal Loan",
+      "amount": 50000,
+      "term_months": 60,
+      "interest_rate": 8.5,
+      "monthly_payment": 990.11
+    },
+    "financial": {
+      "annual_income": 120000,
+      "debt_to_income": 0.25,
+      "employment_status": "Employed",
+      "employment_years": 5,
+      "bank_balance": 25000
+    },
+    "verification": {
+      "id_verified": true,
+      "income_verified": true,
+      "bank_statements": true,
+      "tax_returns": true,
+      "employment_letter": false
+    },
+    "risk": {
+      "default_risk": "LOW",
+      "fraud_score": 0.2,
+      "recommendation": "APPROVE"
+    },
+    "callback_url": "http://localhost:5050/api/test",
+    "status": "pending",
+    "approved_by": null,
+    "decision_time": null,
+    "decision": null,
+    "conditions": [],
+    "notes": null
+  }
+]
